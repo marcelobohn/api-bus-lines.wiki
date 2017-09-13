@@ -1,5 +1,5 @@
 # Estrutura básica de um retorno
-```
+```JSON
 {
 	"linesCount": "1",
 	"lines": [{
